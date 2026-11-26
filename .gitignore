@@ -1,15 +1,14 @@
 
-# this is output file I prevent to push in the github, kind of unneccssary on the repo
+# prevent below extension file from push in GitHub, because these are not meaning, these are output, executable or shell cammnands files
 *.exe
 *.out
+*.o
+*.sh
+
 
 # My personal docs file only available in my vscode or folder
 docs.txt
-
-# this is some shell files I need to clean up exe sometime 
-cleanup-exe.sh
-find-exe.sh
-
+.git
 
 # this is contain visual studio code settings 
 .vscode
