@@ -1,14 +1,9 @@
 
-# prevent below extension file from push in GitHub, because these are not meaning, these are output, executable or shell cammnands files
+# prevent below extension file from push in GitHub, because these are output, executable or shell cammnands files, which are not neccessay to push.
 *.exe
 *.out
 *.o
 *.sh
-
-
-# My personal docs file only available in my vscode or folder
-docs.txt
+*.txt
 .git
-
-# this is contain visual studio code settings 
 .vscode
