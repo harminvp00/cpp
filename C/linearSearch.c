@@ -25,8 +25,7 @@ void linearSearch(int target, int low, int high){
 }
 
 void main(){
-    int low = 0,
     high = sizeof(numbers) / sizeof(numbers[0]) - 1;
     
-    linearSearch(14, low, high);
+    linearSearch(14, 0, high);
 }

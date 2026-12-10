@@ -46,3 +46,4 @@ void main(){
     printf("%d\n", fact_using_recursion(5));
     printf("%d\n", fact_using_loop(5));
 }
+

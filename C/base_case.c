@@ -5,7 +5,8 @@
 #include<stdio.h>
 
 void recursion(int itrations){
-    if (itrations != 0){
+   
+	if (itrations != 0){
         recursion(itrations - 1);
         return;
     }
