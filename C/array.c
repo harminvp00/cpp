@@ -8,7 +8,7 @@ int main(){
     scanf("%d", &len);
 
     // Empty Arrays 
-    int Elements[len] = {};
+    int Elements[len];
 
     // Size of the array 
     int length = sizeof(Elements) / sizeof(Elements[0]);
